@@ -29,8 +29,8 @@ Created an interactive prototype to demonstrate the intended navigation and user
 
 ## Project Links
 
-- **Task 2 – High-Fidelity Design:** https://www.figma.com/design/ZtmQkPoMCBrk5GryBJfmeD/CodeAlpha-Internship-Tasks.?node-id=12-2&p=f
-- **Task 4 – Interactive Prototype:** https://www.figma.com/proto/ZtmQkPoMCBrk5GryBJfmeD/CodeAlpha-Internship-Tasks.?node-id=15-2&p=f&t=oJgASyula5ImVmr3-0&scaling=min-zoom&content-scaling=fixed&page-id=12%3A2&starting-point-node-id=15%3A2
+- **Task 2 – High-Fidelity Design:** [https://www.figma.com/design/ZtmQkPoMCBrk5GryBJfmeD/CodeAlpha-Internship-Tasks.?node-id=12-2&p=f]
+- **Task 4 – Interactive Prototype:** [https://www.figma.com/proto/ZtmQkPoMCBrk5GryBJfmeD/CodeAlpha-Internship-Tasks.?node-id=15-2&p=f&t=oJgASyula5ImVmr3-0&scaling=min-zoom&content-scaling=fixed&page-id=12%3A2&starting-point-node-id=15%3A2]
 
 ## Project Files
 
